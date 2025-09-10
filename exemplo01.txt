@@ -1,0 +1,10 @@
+1. Ferramentas de Trabalho
+VS Code
+Frameworks
+IDE
+
+2. Linguagens de Programação
+JavaScript
+Python
+Ruby
+PHP
